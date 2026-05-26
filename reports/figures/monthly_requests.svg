@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="28" y="38" font-family="Arial" font-size="24" font-weight="700" fill="#222">Monthly 311 Request Trend</text>
+<line x1="70" y1="350" x2="885" y2="350" stroke="#b8b3a7"/>
+<line x1="70" y1="70" x2="70" y2="350" stroke="#b8b3a7"/>
+<path d="M70.0,70.0 L99.1,70.0 L128.2,70.0 L157.3,70.0 L186.4,70.0 L215.5,70.0 L244.6,70.0 L273.8,70.0 L302.9,70.0 L332.0,70.0 L361.1,70.0 L390.2,70.0 L419.3,70.0 L448.4,70.0 L477.5,70.0 L506.6,70.0 L535.7,70.0 L564.8,70.0 L593.9,70.0 L623.0,70.0 L652.1,70.0 L681.2,70.0 L710.4,70.0 L739.5,70.0 L768.6,70.0 L797.7,70.0 L826.8,70.0 L855.9,70.0 L885.0,74.1" fill="none" stroke="#b6465f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="99.1" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="128.2" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="157.3" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="186.4" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="215.5" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="244.6" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="273.8" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="302.9" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="332.0" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="361.1" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="390.2" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="419.3" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="448.4" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="477.5" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="506.6" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="535.7" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="564.8" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="593.9" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="623.0" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="652.1" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="681.2" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="710.4" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="739.5" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="768.6" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="797.7" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="826.8" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="855.9" cy="70.0" r="4" fill="#b6465f"/>
+<circle cx="885.0" cy="74.1" r="4" fill="#b6465f"/>
+<text x="70.0" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2024-01</text>
+<text x="157.3" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2024-04</text>
+<text x="244.6" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2024-07</text>
+<text x="332.0" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2024-10</text>
+<text x="419.3" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2025-01</text>
+<text x="506.6" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2025-04</text>
+<text x="593.9" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2025-07</text>
+<text x="681.2" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2025-10</text>
+<text x="768.6" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2026-01</text>
+<text x="855.9" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2026-04</text>
+<text x="885.0" y="375" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">2026-05</text>
+</svg>

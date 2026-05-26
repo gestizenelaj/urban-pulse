@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+duckdb>=1.0
+networkx>=3.2
+scikit-learn>=1.4
+plotly>=5.20
+altair>=5.2
+geopandas>=0.14
+shapely>=2.0
+

@@ -1,0 +1,98 @@
+[
+  {
+    "agency": "NYPD",
+    "requests": 33173,
+    "median_response_hours": 1.1,
+    "top_complaint": "Noise - Residential"
+  },
+  {
+    "agency": "HPD",
+    "requests": 7169,
+    "median_response_hours": 65.6,
+    "top_complaint": "HEAT/HOT WATER"
+  },
+  {
+    "agency": "DEP",
+    "requests": 2058,
+    "median_response_hours": 22.7,
+    "top_complaint": "Noise"
+  },
+  {
+    "agency": "DOT",
+    "requests": 1995,
+    "median_response_hours": 33.9,
+    "top_complaint": "Street Condition"
+  },
+  {
+    "agency": "DSNY",
+    "requests": 1965,
+    "median_response_hours": 31.7,
+    "top_complaint": "Dirty Condition"
+  },
+  {
+    "agency": "DOHMH",
+    "requests": 914,
+    "median_response_hours": 32.7,
+    "top_complaint": "Rodent"
+  },
+  {
+    "agency": "DPR",
+    "requests": 751,
+    "median_response_hours": 158.6,
+    "top_complaint": "Damaged Tree"
+  },
+  {
+    "agency": "DOB",
+    "requests": 736,
+    "median_response_hours": 313.6,
+    "top_complaint": "General Construction/Plumbing"
+  },
+  {
+    "agency": "TLC",
+    "requests": 464,
+    "median_response_hours": 1687.8,
+    "top_complaint": "For Hire Vehicle Complaint"
+  },
+  {
+    "agency": "DHS",
+    "requests": 330,
+    "median_response_hours": 6.4,
+    "top_complaint": "Homeless Person Assistance"
+  },
+  {
+    "agency": "EDC",
+    "requests": 227,
+    "median_response_hours": 469.0,
+    "top_complaint": "Noise - Helicopter"
+  },
+  {
+    "agency": "DCWP",
+    "requests": 185,
+    "median_response_hours": 60.3,
+    "top_complaint": "Consumer Complaint"
+  },
+  {
+    "agency": "OOS",
+    "requests": 18,
+    "median_response_hours": 1074.6,
+    "top_complaint": "Cannabis Retailer"
+  },
+  {
+    "agency": "DOE",
+    "requests": 12,
+    "median_response_hours": 1539.4,
+    "top_complaint": "School Maintenance"
+  },
+  {
+    "agency": "OTI",
+    "requests": 2,
+    "median_response_hours": 879.0,
+    "top_complaint": "LinkNYC"
+  },
+  {
+    "agency": "NYC311-PRD",
+    "requests": 1,
+    "median_response_hours": 225.8,
+    "top_complaint": "Sidewalk Condition"
+  }
+]

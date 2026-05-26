@@ -1,0 +1,38 @@
+[
+  {
+    "borough": "Brooklyn",
+    "requests": 14734,
+    "median_response_hours": 1.7,
+    "top_complaint": "Noise - Residential"
+  },
+  {
+    "borough": "Queens",
+    "requests": 12227,
+    "median_response_hours": 2.6,
+    "top_complaint": "Illegal Parking"
+  },
+  {
+    "borough": "Bronx",
+    "requests": 10994,
+    "median_response_hours": 3.4,
+    "top_complaint": "Noise - Residential"
+  },
+  {
+    "borough": "Manhattan",
+    "requests": 10267,
+    "median_response_hours": 1.5,
+    "top_complaint": "Noise - Residential"
+  },
+  {
+    "borough": "Staten Island",
+    "requests": 1740,
+    "median_response_hours": 1.7,
+    "top_complaint": "Noise - Residential"
+  },
+  {
+    "borough": "Unspecified",
+    "requests": 38,
+    "median_response_hours": 15.0,
+    "top_complaint": "Ferry Inquiry"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "project": "Urban Pulse",
+  "updated_at": "2026-05-26 06:36:47",
+  "data_mode": "live-api-stratified",
+  "rows_analyzed": 50000,
+  "columns_in_raw_sample": 15,
+  "source_dataset_rows_reported": "21.2M on NYC Open Data page indexed May 2026",
+  "source_dataset_columns_reported": 44,
+  "date_min": "2024-01-31",
+  "date_max": "2026-05-24",
+  "unique_complaint_types": 149,
+  "unique_agencies": 16,
+  "unique_community_districts": 70,
+  "closed_percent": 97.0,
+  "median_response_hours": 2.2,
+  "top_complaint": "Noise - Residential",
+  "top_complaint_count": 11331,
+  "top_agency": "NYPD",
+  "top_agency_count": 33173,
+  "top_borough": "Brooklyn",
+  "top_borough_count": 14734,
+  "peak_hour": 22,
+  "peak_weekday": "Saturday",
+  "highest_rate_community": "BX 12",
+  "highest_rate_per_10k": 152.9,
+  "sources": {
+    "nyc_311": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9/about_data",
+    "community_districts": "https://data.cityofnewyork.us/City-Government/Community-Districts/5crt-au7u",
+    "population": "https://data.cityofnewyork.us/City-Government/New-York-City-Population-By-Community-Districts/xi7c-iiu2",
+    "d3_sankey_reference": "https://d3-graph-gallery.com/sankey",
+    "d3_chord_reference": "https://d3-graph-gallery.com/graph/chord_interactive.html"
+  }
+}

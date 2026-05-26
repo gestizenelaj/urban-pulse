@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Pulse | NYC 311 Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="identity">
+      <strong>Urban Pulse</strong>
+      <span>NYC 311 Complaint Ecosystem</span>
+    </div>
+    <div class="controls" aria-label="Dashboard filters">
+      <label>
+        <span>Borough</span>
+        <select id="borough-filter">
+          <option value="All">All boroughs</option>
+        </select>
+      </label>
+      <label>
+        <span>Map metric</span>
+        <select id="map-metric">
+          <option value="rate_per_10k">Rate per 10k</option>
+          <option value="requests">Request volume</option>
+          <option value="median_response_hours">Median response</option>
+        </select>
+      </label>
+      <button id="reset-filters" type="button">Reset</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Dashboard views">
+    <button class="tab active" type="button" data-view="overview">Overview</button>
+    <button class="tab" type="button" data-view="flows">Flows</button>
+    <button class="tab" type="button" data-view="network">Network</button>
+    <button class="tab" type="button" data-view="map">Map</button>
+    <button class="tab" type="button" data-view="time">Time</button>
+  </nav>
+
+  <main>
+    <section class="view active" id="view-overview">
+      <div id="status" class="status">Loading project data...</div>
+      <div class="metric-grid" id="metric-grid"></div>
+      <div class="two-column">
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Top Complaint Types</h2>
+          </div>
+          <div class="chart tall" id="top-complaints-chart"></div>
+        </section>
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Agency Workload</h2>
+          </div>
+          <div class="chart tall" id="top-agencies-chart"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="view" id="view-flows">
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Borough to Agency to Complaint to Status</h2>
+        </div>
+        <div class="chart sankey" id="sankey-chart"></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-network">
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Neighborhood and Complaint Network</h2>
+        </div>
+        <div class="chart network" id="network-chart"></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-map">
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Community District Pattern</h2>
+        </div>
+        <div class="chart map" id="map-chart"></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-time">
+      <div class="two-column">
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Monthly Trend</h2>
+          </div>
+          <div class="chart medium" id="monthly-chart"></div>
+        </section>
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Weekday and Hour</h2>
+          </div>
+          <div class="chart medium" id="heatmap-chart"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="tooltip" role="status" aria-live="polite"></div>
+</body>
+</html>
+

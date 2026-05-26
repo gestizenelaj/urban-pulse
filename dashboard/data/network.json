@@ -1,0 +1,910 @@
+{
+  "nodes": [
+    {
+      "id": "community:BX 12",
+      "label": "BX 12",
+      "kind": "Community",
+      "group": "Bronx",
+      "value": 1984,
+      "pagerank": 0.24506547196068365
+    },
+    {
+      "id": "complaint:Noise - Residential",
+      "label": "Noise - Residential",
+      "kind": "Complaint",
+      "group": "Noise",
+      "value": 7680,
+      "pagerank": 1.0
+    },
+    {
+      "id": "community:QN 05",
+      "label": "QN 05",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 901,
+      "pagerank": 0.1269224874385163
+    },
+    {
+      "id": "complaint:Illegal Parking",
+      "label": "Illegal Parking",
+      "kind": "Complaint",
+      "group": "Mobility",
+      "value": 5292,
+      "pagerank": 0.7137345626212733
+    },
+    {
+      "id": "community:BK 11",
+      "label": "BK 11",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 774,
+      "pagerank": 0.1122039597540117
+    },
+    {
+      "id": "community:MN 12",
+      "label": "MN 12",
+      "kind": "Community",
+      "group": "Manhattan",
+      "value": 1301,
+      "pagerank": 0.19362863409736003
+    },
+    {
+      "id": "complaint:Noise - Street/Sidewalk",
+      "label": "Noise - Street/Sidewalk",
+      "kind": "Complaint",
+      "group": "Noise",
+      "value": 3042,
+      "pagerank": 0.4215359036545699
+    },
+    {
+      "id": "community:BK 02",
+      "label": "BK 02",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 647,
+      "pagerank": 0.09703328003082083
+    },
+    {
+      "id": "community:QN 01",
+      "label": "QN 01",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 931,
+      "pagerank": 0.13269032770347308
+    },
+    {
+      "id": "community:QN 07",
+      "label": "QN 07",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 703,
+      "pagerank": 0.1044352098880115
+    },
+    {
+      "id": "community:QN 09",
+      "label": "QN 09",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 577,
+      "pagerank": 0.08977789512081615
+    },
+    {
+      "id": "complaint:HEAT/HOT WATER",
+      "label": "HEAT/HOT WATER",
+      "kind": "Complaint",
+      "group": "Housing",
+      "value": 1896,
+      "pagerank": 0.2644179716931484
+    },
+    {
+      "id": "community:QN 12",
+      "label": "QN 12",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 610,
+      "pagerank": 0.09334235604375507
+    },
+    {
+      "id": "community:BX 07",
+      "label": "BX 07",
+      "kind": "Community",
+      "group": "Bronx",
+      "value": 739,
+      "pagerank": 0.10824707996450943
+    },
+    {
+      "id": "community:BK 01",
+      "label": "BK 01",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 738,
+      "pagerank": 0.11047977771914891
+    },
+    {
+      "id": "community:BK 05",
+      "label": "BK 05",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 770,
+      "pagerank": 0.13249992032114033
+    },
+    {
+      "id": "community:BK 04",
+      "label": "BK 04",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 652,
+      "pagerank": 0.09979699396464926
+    },
+    {
+      "id": "community:MN 03",
+      "label": "MN 03",
+      "kind": "Community",
+      "group": "Manhattan",
+      "value": 628,
+      "pagerank": 0.09748197789476881
+    },
+    {
+      "id": "community:MN 10",
+      "label": "MN 10",
+      "kind": "Community",
+      "group": "Manhattan",
+      "value": 760,
+      "pagerank": 0.11214343547459432
+    },
+    {
+      "id": "community:MN 09",
+      "label": "MN 09",
+      "kind": "Community",
+      "group": "Manhattan",
+      "value": 769,
+      "pagerank": 0.113499008906299
+    },
+    {
+      "id": "community:BX 04",
+      "label": "BX 04",
+      "kind": "Community",
+      "group": "Bronx",
+      "value": 717,
+      "pagerank": 0.10585415085802578
+    },
+    {
+      "id": "community:BK 03",
+      "label": "BK 03",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 483,
+      "pagerank": 0.07913462615006808
+    },
+    {
+      "id": "community:BK 15",
+      "label": "BK 15",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 499,
+      "pagerank": 0.08079066042807892
+    },
+    {
+      "id": "community:BK 14",
+      "label": "BK 14",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 740,
+      "pagerank": 0.10861832902869231
+    },
+    {
+      "id": "community:BX 09",
+      "label": "BX 09",
+      "kind": "Community",
+      "group": "Bronx",
+      "value": 534,
+      "pagerank": 0.08441809691117216
+    },
+    {
+      "id": "community:QN 10",
+      "label": "QN 10",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 501,
+      "pagerank": 0.08085548091247155
+    },
+    {
+      "id": "community:BX 05",
+      "label": "BX 05",
+      "kind": "Community",
+      "group": "Bronx",
+      "value": 634,
+      "pagerank": 0.09634560546786257
+    },
+    {
+      "id": "complaint:Noise - Commercial",
+      "label": "Noise - Commercial",
+      "kind": "Complaint",
+      "group": "Noise",
+      "value": 937,
+      "pagerank": 0.14388881854605268
+    },
+    {
+      "id": "community:QN 03",
+      "label": "QN 03",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 584,
+      "pagerank": 0.09124479332143988
+    },
+    {
+      "id": "community:BK 17",
+      "label": "BK 17",
+      "kind": "Community",
+      "group": "Brooklyn",
+      "value": 484,
+      "pagerank": 0.07945506063846448
+    },
+    {
+      "id": "community:BX 08",
+      "label": "BX 08",
+      "kind": "Community",
+      "group": "Bronx",
+      "value": 464,
+      "pagerank": 0.07615123177996917
+    },
+    {
+      "id": "community:MN 07",
+      "label": "MN 07",
+      "kind": "Community",
+      "group": "Manhattan",
+      "value": 410,
+      "pagerank": 0.07025716962442038
+    },
+    {
+      "id": "community:QN 04",
+      "label": "QN 04",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 571,
+      "pagerank": 0.08959608879166787
+    },
+    {
+      "id": "complaint:Blocked Driveway",
+      "label": "Blocked Driveway",
+      "kind": "Complaint",
+      "group": "Mobility",
+      "value": 1692,
+      "pagerank": 0.24343364697267492
+    },
+    {
+      "id": "community:MN 04",
+      "label": "MN 04",
+      "kind": "Community",
+      "group": "Manhattan",
+      "value": 302,
+      "pagerank": 0.05768222213666684
+    },
+    {
+      "id": "community:QN 08",
+      "label": "QN 08",
+      "kind": "Community",
+      "group": "Queens",
+      "value": 289,
+      "pagerank": 0.05606371412000208
+    },
+    {
+      "id": "complaint:Noise - Vehicle",
+      "label": "Noise - Vehicle",
+      "kind": "Complaint",
+      "group": "Noise",
+      "value": 79,
+      "pagerank": 0.03364291061373607
+    },
+    {
+      "id": "complaint:Abandoned Vehicle",
+      "label": "Abandoned Vehicle",
+      "kind": "Complaint",
+      "group": "Other Civic Services",
+      "value": 78,
+      "pagerank": 0.035057212436998005
+    }
+  ],
+  "links": [
+    {
+      "source": "community:BX 12",
+      "target": "complaint:Noise - Residential",
+      "weight": 1610
+    },
+    {
+      "source": "community:QN 05",
+      "target": "complaint:Illegal Parking",
+      "weight": 582
+    },
+    {
+      "source": "community:BK 11",
+      "target": "complaint:Illegal Parking",
+      "weight": 458
+    },
+    {
+      "source": "community:MN 12",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 400
+    },
+    {
+      "source": "community:BK 02",
+      "target": "complaint:Illegal Parking",
+      "weight": 375
+    },
+    {
+      "source": "community:MN 12",
+      "target": "complaint:Noise - Residential",
+      "weight": 341
+    },
+    {
+      "source": "community:QN 01",
+      "target": "complaint:Illegal Parking",
+      "weight": 300
+    },
+    {
+      "source": "community:QN 07",
+      "target": "complaint:Illegal Parking",
+      "weight": 279
+    },
+    {
+      "source": "community:QN 09",
+      "target": "complaint:Illegal Parking",
+      "weight": 274
+    },
+    {
+      "source": "community:MN 12",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 269
+    },
+    {
+      "source": "community:QN 12",
+      "target": "complaint:Noise - Residential",
+      "weight": 263
+    },
+    {
+      "source": "community:BX 07",
+      "target": "complaint:Noise - Residential",
+      "weight": 263
+    },
+    {
+      "source": "community:BK 01",
+      "target": "complaint:Noise - Residential",
+      "weight": 260
+    },
+    {
+      "source": "community:BK 05",
+      "target": "complaint:Noise - Residential",
+      "weight": 257
+    },
+    {
+      "source": "community:BK 04",
+      "target": "complaint:Noise - Residential",
+      "weight": 248
+    },
+    {
+      "source": "community:MN 03",
+      "target": "complaint:Noise - Residential",
+      "weight": 246
+    },
+    {
+      "source": "community:MN 10",
+      "target": "complaint:Noise - Residential",
+      "weight": 246
+    },
+    {
+      "source": "community:MN 09",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 242
+    },
+    {
+      "source": "community:BX 04",
+      "target": "complaint:Noise - Residential",
+      "weight": 240
+    },
+    {
+      "source": "community:BK 03",
+      "target": "complaint:Noise - Residential",
+      "weight": 237
+    },
+    {
+      "source": "community:BK 05",
+      "target": "complaint:Illegal Parking",
+      "weight": 236
+    },
+    {
+      "source": "community:BX 07",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 221
+    },
+    {
+      "source": "community:BK 15",
+      "target": "complaint:Illegal Parking",
+      "weight": 221
+    },
+    {
+      "source": "community:BK 14",
+      "target": "complaint:Noise - Residential",
+      "weight": 220
+    },
+    {
+      "source": "community:BX 09",
+      "target": "complaint:Noise - Residential",
+      "weight": 215
+    },
+    {
+      "source": "community:QN 10",
+      "target": "complaint:Noise - Residential",
+      "weight": 213
+    },
+    {
+      "source": "community:BX 04",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 211
+    },
+    {
+      "source": "community:QN 01",
+      "target": "complaint:Noise - Residential",
+      "weight": 208
+    },
+    {
+      "source": "community:BX 05",
+      "target": "complaint:Noise - Residential",
+      "weight": 208
+    },
+    {
+      "source": "community:MN 10",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 206
+    },
+    {
+      "source": "community:BK 01",
+      "target": "complaint:Noise - Commercial",
+      "weight": 204
+    },
+    {
+      "source": "community:BK 14",
+      "target": "complaint:Illegal Parking",
+      "weight": 203
+    },
+    {
+      "source": "community:QN 03",
+      "target": "complaint:Illegal Parking",
+      "weight": 200
+    },
+    {
+      "source": "community:BK 17",
+      "target": "complaint:Noise - Residential",
+      "weight": 197
+    },
+    {
+      "source": "community:QN 07",
+      "target": "complaint:Noise - Residential",
+      "weight": 191
+    },
+    {
+      "source": "community:BX 08",
+      "target": "complaint:Noise - Residential",
+      "weight": 191
+    },
+    {
+      "source": "community:BX 08",
+      "target": "complaint:Illegal Parking",
+      "weight": 189
+    },
+    {
+      "source": "community:BK 11",
+      "target": "complaint:Noise - Residential",
+      "weight": 188
+    },
+    {
+      "source": "community:BK 02",
+      "target": "complaint:Noise - Residential",
+      "weight": 182
+    },
+    {
+      "source": "community:MN 09",
+      "target": "complaint:Noise - Residential",
+      "weight": 182
+    },
+    {
+      "source": "community:MN 07",
+      "target": "complaint:Noise - Residential",
+      "weight": 176
+    },
+    {
+      "source": "community:BX 04",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 174
+    },
+    {
+      "source": "community:QN 09",
+      "target": "complaint:Noise - Residential",
+      "weight": 174
+    },
+    {
+      "source": "community:BX 12",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 172
+    },
+    {
+      "source": "community:MN 03",
+      "target": "complaint:Noise - Commercial",
+      "weight": 172
+    },
+    {
+      "source": "community:QN 04",
+      "target": "complaint:Noise - Residential",
+      "weight": 172
+    },
+    {
+      "source": "community:QN 05",
+      "target": "complaint:Noise - Residential",
+      "weight": 171
+    },
+    {
+      "source": "community:QN 10",
+      "target": "complaint:Illegal Parking",
+      "weight": 171
+    },
+    {
+      "source": "community:BX 05",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 170
+    },
+    {
+      "source": "community:QN 03",
+      "target": "complaint:Blocked Driveway",
+      "weight": 167
+    },
+    {
+      "source": "community:BX 05",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 166
+    },
+    {
+      "source": "community:BK 04",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 164
+    },
+    {
+      "source": "community:MN 04",
+      "target": "complaint:Noise - Residential",
+      "weight": 164
+    },
+    {
+      "source": "community:QN 04",
+      "target": "complaint:Blocked Driveway",
+      "weight": 160
+    },
+    {
+      "source": "community:QN 04",
+      "target": "complaint:Illegal Parking",
+      "weight": 157
+    },
+    {
+      "source": "community:QN 08",
+      "target": "complaint:Illegal Parking",
+      "weight": 153
+    },
+    {
+      "source": "community:MN 12",
+      "target": "complaint:Illegal Parking",
+      "weight": 149
+    },
+    {
+      "source": "community:QN 05",
+      "target": "complaint:Blocked Driveway",
+      "weight": 148
+    },
+    {
+      "source": "community:MN 10",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 147
+    },
+    {
+      "source": "community:QN 12",
+      "target": "complaint:Illegal Parking",
+      "weight": 146
+    },
+    {
+      "source": "community:BK 01",
+      "target": "complaint:Illegal Parking",
+      "weight": 144
+    },
+    {
+      "source": "community:BX 07",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 144
+    },
+    {
+      "source": "community:BK 14",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 142
+    },
+    {
+      "source": "community:BK 15",
+      "target": "complaint:Noise - Residential",
+      "weight": 141
+    },
+    {
+      "source": "community:QN 03",
+      "target": "complaint:Noise - Residential",
+      "weight": 140
+    },
+    {
+      "source": "community:QN 01",
+      "target": "complaint:Noise - Commercial",
+      "weight": 137
+    },
+    {
+      "source": "community:QN 08",
+      "target": "complaint:Noise - Residential",
+      "weight": 136
+    },
+    {
+      "source": "community:MN 03",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 134
+    },
+    {
+      "source": "community:MN 09",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 133
+    },
+    {
+      "source": "community:QN 07",
+      "target": "complaint:Blocked Driveway",
+      "weight": 132
+    },
+    {
+      "source": "community:BK 01",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 130
+    },
+    {
+      "source": "community:QN 09",
+      "target": "complaint:Blocked Driveway",
+      "weight": 129
+    },
+    {
+      "source": "community:BK 11",
+      "target": "complaint:Blocked Driveway",
+      "weight": 128
+    },
+    {
+      "source": "community:BK 17",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 126
+    },
+    {
+      "source": "community:BK 03",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 123
+    },
+    {
+      "source": "community:BX 09",
+      "target": "complaint:Illegal Parking",
+      "weight": 120
+    },
+    {
+      "source": "community:QN 10",
+      "target": "complaint:Blocked Driveway",
+      "weight": 117
+    },
+    {
+      "source": "community:BK 05",
+      "target": "complaint:Blocked Driveway",
+      "weight": 116
+    },
+    {
+      "source": "community:MN 09",
+      "target": "complaint:Illegal Parking",
+      "weight": 115
+    },
+    {
+      "source": "community:BX 12",
+      "target": "complaint:Illegal Parking",
+      "weight": 114
+    },
+    {
+      "source": "community:QN 12",
+      "target": "complaint:Blocked Driveway",
+      "weight": 112
+    },
+    {
+      "source": "community:BX 07",
+      "target": "complaint:Illegal Parking",
+      "weight": 111
+    },
+    {
+      "source": "community:BK 04",
+      "target": "complaint:Noise - Commercial",
+      "weight": 109
+    },
+    {
+      "source": "community:BK 14",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 109
+    },
+    {
+      "source": "community:QN 01",
+      "target": "complaint:Blocked Driveway",
+      "weight": 106
+    },
+    {
+      "source": "community:BX 09",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 103
+    },
+    {
+      "source": "community:QN 07",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 101
+    },
+    {
+      "source": "community:MN 09",
+      "target": "complaint:Noise - Commercial",
+      "weight": 97
+    },
+    {
+      "source": "community:BX 09",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 96
+    },
+    {
+      "source": "community:MN 10",
+      "target": "complaint:Noise - Commercial",
+      "weight": 96
+    },
+    {
+      "source": "community:BX 04",
+      "target": "complaint:Illegal Parking",
+      "weight": 92
+    },
+    {
+      "source": "community:BK 02",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 90
+    },
+    {
+      "source": "community:QN 01",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 90
+    },
+    {
+      "source": "community:BX 05",
+      "target": "complaint:Illegal Parking",
+      "weight": 90
+    },
+    {
+      "source": "community:QN 01",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 90
+    },
+    {
+      "source": "community:QN 12",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 89
+    },
+    {
+      "source": "community:BX 12",
+      "target": "complaint:Blocked Driveway",
+      "weight": 88
+    },
+    {
+      "source": "community:BX 08",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 84
+    },
+    {
+      "source": "community:BK 05",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 83
+    },
+    {
+      "source": "community:BK 17",
+      "target": "complaint:Blocked Driveway",
+      "weight": 83
+    },
+    {
+      "source": "community:QN 04",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 82
+    },
+    {
+      "source": "community:MN 07",
+      "target": "complaint:Illegal Parking",
+      "weight": 81
+    },
+    {
+      "source": "community:MN 12",
+      "target": "complaint:Noise - Vehicle",
+      "weight": 79
+    },
+    {
+      "source": "community:BK 17",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 78
+    },
+    {
+      "source": "community:MN 04",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 78
+    },
+    {
+      "source": "community:BK 05",
+      "target": "complaint:Abandoned Vehicle",
+      "weight": 78
+    },
+    {
+      "source": "community:QN 03",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 77
+    },
+    {
+      "source": "community:MN 07",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 77
+    },
+    {
+      "source": "community:MN 03",
+      "target": "complaint:Illegal Parking",
+      "weight": 76
+    },
+    {
+      "source": "community:BK 15",
+      "target": "complaint:Blocked Driveway",
+      "weight": 76
+    },
+    {
+      "source": "community:MN 07",
+      "target": "complaint:HEAT/HOT WATER",
+      "weight": 76
+    },
+    {
+      "source": "community:BK 04",
+      "target": "complaint:Illegal Parking",
+      "weight": 67
+    },
+    {
+      "source": "community:BK 14",
+      "target": "complaint:Blocked Driveway",
+      "weight": 66
+    },
+    {
+      "source": "community:MN 10",
+      "target": "complaint:Illegal Parking",
+      "weight": 65
+    },
+    {
+      "source": "community:BK 03",
+      "target": "complaint:Illegal Parking",
+      "weight": 64
+    },
+    {
+      "source": "community:BK 04",
+      "target": "complaint:Blocked Driveway",
+      "weight": 64
+    },
+    {
+      "source": "community:MN 12",
+      "target": "complaint:Noise - Commercial",
+      "weight": 63
+    },
+    {
+      "source": "community:BK 15",
+      "target": "complaint:Noise - Street/Sidewalk",
+      "weight": 61
+    },
+    {
+      "source": "community:MN 04",
+      "target": "complaint:Illegal Parking",
+      "weight": 60
+    },
+    {
+      "source": "community:BK 03",
+      "target": "complaint:Noise - Commercial",
+      "weight": 59
+    }
+  ]
+}

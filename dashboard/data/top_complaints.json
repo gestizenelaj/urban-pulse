@@ -1,0 +1,127 @@
+[
+  {
+    "complaint_type": "Noise - Residential",
+    "requests": 11331,
+    "median_response_hours": 1.0
+  },
+  {
+    "complaint_type": "Illegal Parking",
+    "requests": 7997,
+    "median_response_hours": 1.7
+  },
+  {
+    "complaint_type": "Noise - Street/Sidewalk",
+    "requests": 4979,
+    "median_response_hours": 0.7
+  },
+  {
+    "complaint_type": "HEAT/HOT WATER",
+    "requests": 3655,
+    "median_response_hours": 41.4
+  },
+  {
+    "complaint_type": "Blocked Driveway",
+    "requests": 2880,
+    "median_response_hours": 1.8
+  },
+  {
+    "complaint_type": "Noise - Commercial",
+    "requests": 2405,
+    "median_response_hours": 0.6
+  },
+  {
+    "complaint_type": "Noise - Vehicle",
+    "requests": 1057,
+    "median_response_hours": 0.7
+  },
+  {
+    "complaint_type": "UNSANITARY CONDITION",
+    "requests": 999,
+    "median_response_hours": 214.5
+  },
+  {
+    "complaint_type": "Noise",
+    "requests": 947,
+    "median_response_hours": 42.1
+  },
+  {
+    "complaint_type": "Street Condition",
+    "requests": 714,
+    "median_response_hours": 20.7
+  },
+  {
+    "complaint_type": "PLUMBING",
+    "requests": 550,
+    "median_response_hours": 164.9
+  },
+  {
+    "complaint_type": "Abandoned Vehicle",
+    "requests": 546,
+    "median_response_hours": 1.7
+  },
+  {
+    "complaint_type": "Traffic Signal Condition",
+    "requests": 496,
+    "median_response_hours": 2.2
+  },
+  {
+    "complaint_type": "Water System",
+    "requests": 490,
+    "median_response_hours": 9.3
+  },
+  {
+    "complaint_type": "Dirty Condition",
+    "requests": 441,
+    "median_response_hours": 16.1
+  },
+  {
+    "complaint_type": "Rodent",
+    "requests": 420,
+    "median_response_hours": 4.3
+  },
+  {
+    "complaint_type": "Street Light Condition",
+    "requests": 414,
+    "median_response_hours": 156.6
+  },
+  {
+    "complaint_type": "PAINT/PLASTER",
+    "requests": 406,
+    "median_response_hours": 180.8
+  },
+  {
+    "complaint_type": "Illegal Fireworks",
+    "requests": 382,
+    "median_response_hours": 0.9
+  },
+  {
+    "complaint_type": "WATER LEAK",
+    "requests": 376,
+    "median_response_hours": 254.8
+  },
+  {
+    "complaint_type": "Encampment",
+    "requests": 368,
+    "median_response_hours": 1.2
+  },
+  {
+    "complaint_type": "Non-Emergency Police Matter",
+    "requests": 342,
+    "median_response_hours": 0.7
+  },
+  {
+    "complaint_type": "DOOR/WINDOW",
+    "requests": 329,
+    "median_response_hours": 238.4
+  },
+  {
+    "complaint_type": "Derelict Vehicles",
+    "requests": 318,
+    "median_response_hours": 16.7
+  },
+  {
+    "complaint_type": "Illegal Dumping",
+    "requests": 292,
+    "median_response_hours": 59.6
+  }
+]

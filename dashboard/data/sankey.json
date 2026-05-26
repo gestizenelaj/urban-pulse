@@ -1,0 +1,976 @@
+{
+  "nodes": [
+    {
+      "id": "Borough:Bronx",
+      "name": "Bronx",
+      "stage": "Borough"
+    },
+    {
+      "id": "Agency:DCWP",
+      "name": "DCWP",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DEP",
+      "name": "DEP",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DHS",
+      "name": "DHS",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DOB",
+      "name": "DOB",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DOHMH",
+      "name": "DOHMH",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DOT",
+      "name": "DOT",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DPR",
+      "name": "DPR",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:DSNY",
+      "name": "DSNY",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:EDC",
+      "name": "EDC",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:HPD",
+      "name": "HPD",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:NYPD",
+      "name": "NYPD",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:Other agencies",
+      "name": "Other agencies",
+      "stage": "Agency"
+    },
+    {
+      "id": "Agency:TLC",
+      "name": "TLC",
+      "stage": "Agency"
+    },
+    {
+      "id": "Borough:Brooklyn",
+      "name": "Brooklyn",
+      "stage": "Borough"
+    },
+    {
+      "id": "Borough:Manhattan",
+      "name": "Manhattan",
+      "stage": "Borough"
+    },
+    {
+      "id": "Borough:Queens",
+      "name": "Queens",
+      "stage": "Borough"
+    },
+    {
+      "id": "Borough:Staten Island",
+      "name": "Staten Island",
+      "stage": "Borough"
+    },
+    {
+      "id": "Borough:Unspecified",
+      "name": "Unspecified",
+      "stage": "Borough"
+    },
+    {
+      "id": "Complaint:Other complaint types",
+      "name": "Other complaint types",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Noise",
+      "name": "Noise",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Water System",
+      "name": "Water System",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Rodent",
+      "name": "Rodent",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Street Condition",
+      "name": "Street Condition",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Street Light Condition",
+      "name": "Street Light Condition",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Traffic Signal Condition",
+      "name": "Traffic Signal Condition",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Dirty Condition",
+      "name": "Dirty Condition",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:HEAT/HOT WATER",
+      "name": "HEAT/HOT WATER",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:PAINT/PLASTER",
+      "name": "PAINT/PLASTER",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:PLUMBING",
+      "name": "PLUMBING",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:UNSANITARY CONDITION",
+      "name": "UNSANITARY CONDITION",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Abandoned Vehicle",
+      "name": "Abandoned Vehicle",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Blocked Driveway",
+      "name": "Blocked Driveway",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Illegal Parking",
+      "name": "Illegal Parking",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Noise - Commercial",
+      "name": "Noise - Commercial",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Noise - Residential",
+      "name": "Noise - Residential",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Noise - Street/Sidewalk",
+      "name": "Noise - Street/Sidewalk",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Complaint:Noise - Vehicle",
+      "name": "Noise - Vehicle",
+      "stage": "Complaint"
+    },
+    {
+      "id": "Status:Closed",
+      "name": "Closed",
+      "stage": "Status"
+    },
+    {
+      "id": "Status:In Progress",
+      "name": "In Progress",
+      "stage": "Status"
+    },
+    {
+      "id": "Status:Open",
+      "name": "Open",
+      "stage": "Status"
+    },
+    {
+      "id": "Status:Other status",
+      "name": "Other status",
+      "stage": "Status"
+    },
+    {
+      "id": "Status:Assigned",
+      "name": "Assigned",
+      "stage": "Status"
+    },
+    {
+      "id": "Status:Started",
+      "name": "Started",
+      "stage": "Status"
+    }
+  ],
+  "links": [
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DCWP",
+      "value": 21
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DEP",
+      "value": 244
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DHS",
+      "value": 17
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DOB",
+      "value": 119
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DOHMH",
+      "value": 115
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DOT",
+      "value": 233
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DPR",
+      "value": 69
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:DSNY",
+      "value": 295
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:EDC",
+      "value": 5
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:HPD",
+      "value": 2445
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:NYPD",
+      "value": 7404
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:Other agencies",
+      "value": 7
+    },
+    {
+      "source": "Borough:Bronx",
+      "target": "Agency:TLC",
+      "value": 20
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DCWP",
+      "value": 72
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DEP",
+      "value": 602
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DHS",
+      "value": 67
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DOB",
+      "value": 225
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DOHMH",
+      "value": 293
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DOT",
+      "value": 578
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DPR",
+      "value": 249
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:DSNY",
+      "value": 691
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:EDC",
+      "value": 11
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:HPD",
+      "value": 1945
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:NYPD",
+      "value": 9939
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:Other agencies",
+      "value": 14
+    },
+    {
+      "source": "Borough:Brooklyn",
+      "target": "Agency:TLC",
+      "value": 48
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DCWP",
+      "value": 55
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DEP",
+      "value": 617
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DHS",
+      "value": 210
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DOB",
+      "value": 143
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DOHMH",
+      "value": 290
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DOT",
+      "value": 397
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DPR",
+      "value": 98
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:DSNY",
+      "value": 322
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:EDC",
+      "value": 189
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:HPD",
+      "value": 1596
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:NYPD",
+      "value": 6099
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:Other agencies",
+      "value": 4
+    },
+    {
+      "source": "Borough:Manhattan",
+      "target": "Agency:TLC",
+      "value": 247
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DCWP",
+      "value": 30
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DEP",
+      "value": 484
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DHS",
+      "value": 35
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DOB",
+      "value": 212
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DOHMH",
+      "value": 185
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DOT",
+      "value": 598
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DPR",
+      "value": 256
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:DSNY",
+      "value": 536
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:EDC",
+      "value": 18
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:HPD",
+      "value": 1075
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:NYPD",
+      "value": 8653
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:Other agencies",
+      "value": 5
+    },
+    {
+      "source": "Borough:Queens",
+      "target": "Agency:TLC",
+      "value": 140
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DCWP",
+      "value": 6
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DEP",
+      "value": 111
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DHS",
+      "value": 1
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DOB",
+      "value": 37
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DOHMH",
+      "value": 30
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DOT",
+      "value": 167
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DPR",
+      "value": 79
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:DSNY",
+      "value": 116
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:EDC",
+      "value": 4
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:HPD",
+      "value": 108
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:NYPD",
+      "value": 1077
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:Other agencies",
+      "value": 3
+    },
+    {
+      "source": "Borough:Staten Island",
+      "target": "Agency:TLC",
+      "value": 1
+    },
+    {
+      "source": "Borough:Unspecified",
+      "target": "Agency:DCWP",
+      "value": 1
+    },
+    {
+      "source": "Borough:Unspecified",
+      "target": "Agency:DOHMH",
+      "value": 1
+    },
+    {
+      "source": "Borough:Unspecified",
+      "target": "Agency:DOT",
+      "value": 22
+    },
+    {
+      "source": "Borough:Unspecified",
+      "target": "Agency:DSNY",
+      "value": 5
+    },
+    {
+      "source": "Borough:Unspecified",
+      "target": "Agency:NYPD",
+      "value": 1
+    },
+    {
+      "source": "Borough:Unspecified",
+      "target": "Agency:TLC",
+      "value": 8
+    },
+    {
+      "source": "Agency:DCWP",
+      "target": "Complaint:Other complaint types",
+      "value": 185
+    },
+    {
+      "source": "Agency:DEP",
+      "target": "Complaint:Noise",
+      "value": 947
+    },
+    {
+      "source": "Agency:DEP",
+      "target": "Complaint:Other complaint types",
+      "value": 621
+    },
+    {
+      "source": "Agency:DEP",
+      "target": "Complaint:Water System",
+      "value": 490
+    },
+    {
+      "source": "Agency:DHS",
+      "target": "Complaint:Other complaint types",
+      "value": 330
+    },
+    {
+      "source": "Agency:DOB",
+      "target": "Complaint:Other complaint types",
+      "value": 736
+    },
+    {
+      "source": "Agency:DOHMH",
+      "target": "Complaint:Other complaint types",
+      "value": 494
+    },
+    {
+      "source": "Agency:DOHMH",
+      "target": "Complaint:Rodent",
+      "value": 420
+    },
+    {
+      "source": "Agency:DOT",
+      "target": "Complaint:Other complaint types",
+      "value": 371
+    },
+    {
+      "source": "Agency:DOT",
+      "target": "Complaint:Street Condition",
+      "value": 714
+    },
+    {
+      "source": "Agency:DOT",
+      "target": "Complaint:Street Light Condition",
+      "value": 414
+    },
+    {
+      "source": "Agency:DOT",
+      "target": "Complaint:Traffic Signal Condition",
+      "value": 496
+    },
+    {
+      "source": "Agency:DPR",
+      "target": "Complaint:Other complaint types",
+      "value": 751
+    },
+    {
+      "source": "Agency:DSNY",
+      "target": "Complaint:Dirty Condition",
+      "value": 441
+    },
+    {
+      "source": "Agency:DSNY",
+      "target": "Complaint:Other complaint types",
+      "value": 1524
+    },
+    {
+      "source": "Agency:EDC",
+      "target": "Complaint:Other complaint types",
+      "value": 227
+    },
+    {
+      "source": "Agency:HPD",
+      "target": "Complaint:HEAT/HOT WATER",
+      "value": 3655
+    },
+    {
+      "source": "Agency:HPD",
+      "target": "Complaint:Other complaint types",
+      "value": 1559
+    },
+    {
+      "source": "Agency:HPD",
+      "target": "Complaint:PAINT/PLASTER",
+      "value": 406
+    },
+    {
+      "source": "Agency:HPD",
+      "target": "Complaint:PLUMBING",
+      "value": 550
+    },
+    {
+      "source": "Agency:HPD",
+      "target": "Complaint:UNSANITARY CONDITION",
+      "value": 999
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Abandoned Vehicle",
+      "value": 546
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Blocked Driveway",
+      "value": 2880
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Illegal Parking",
+      "value": 7997
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Noise - Commercial",
+      "value": 2405
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Noise - Residential",
+      "value": 11331
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Noise - Street/Sidewalk",
+      "value": 4979
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Noise - Vehicle",
+      "value": 1057
+    },
+    {
+      "source": "Agency:NYPD",
+      "target": "Complaint:Other complaint types",
+      "value": 1978
+    },
+    {
+      "source": "Agency:Other agencies",
+      "target": "Complaint:Other complaint types",
+      "value": 33
+    },
+    {
+      "source": "Agency:TLC",
+      "target": "Complaint:Other complaint types",
+      "value": 464
+    },
+    {
+      "source": "Complaint:Abandoned Vehicle",
+      "target": "Status:Closed",
+      "value": 543
+    },
+    {
+      "source": "Complaint:Abandoned Vehicle",
+      "target": "Status:In Progress",
+      "value": 3
+    },
+    {
+      "source": "Complaint:Blocked Driveway",
+      "target": "Status:Closed",
+      "value": 2839
+    },
+    {
+      "source": "Complaint:Blocked Driveway",
+      "target": "Status:In Progress",
+      "value": 41
+    },
+    {
+      "source": "Complaint:Dirty Condition",
+      "target": "Status:Closed",
+      "value": 423
+    },
+    {
+      "source": "Complaint:Dirty Condition",
+      "target": "Status:In Progress",
+      "value": 18
+    },
+    {
+      "source": "Complaint:HEAT/HOT WATER",
+      "target": "Status:Closed",
+      "value": 3508
+    },
+    {
+      "source": "Complaint:HEAT/HOT WATER",
+      "target": "Status:Open",
+      "value": 147
+    },
+    {
+      "source": "Complaint:Illegal Parking",
+      "target": "Status:Closed",
+      "value": 7910
+    },
+    {
+      "source": "Complaint:Illegal Parking",
+      "target": "Status:In Progress",
+      "value": 87
+    },
+    {
+      "source": "Complaint:Noise",
+      "target": "Status:Closed",
+      "value": 927
+    },
+    {
+      "source": "Complaint:Noise",
+      "target": "Status:Open",
+      "value": 20
+    },
+    {
+      "source": "Complaint:Noise - Commercial",
+      "target": "Status:Closed",
+      "value": 2379
+    },
+    {
+      "source": "Complaint:Noise - Commercial",
+      "target": "Status:In Progress",
+      "value": 26
+    },
+    {
+      "source": "Complaint:Noise - Residential",
+      "target": "Status:Closed",
+      "value": 11195
+    },
+    {
+      "source": "Complaint:Noise - Residential",
+      "target": "Status:In Progress",
+      "value": 136
+    },
+    {
+      "source": "Complaint:Noise - Street/Sidewalk",
+      "target": "Status:Closed",
+      "value": 4962
+    },
+    {
+      "source": "Complaint:Noise - Street/Sidewalk",
+      "target": "Status:In Progress",
+      "value": 16
+    },
+    {
+      "source": "Complaint:Noise - Street/Sidewalk",
+      "target": "Status:Other status",
+      "value": 1
+    },
+    {
+      "source": "Complaint:Noise - Vehicle",
+      "target": "Status:Closed",
+      "value": 1050
+    },
+    {
+      "source": "Complaint:Noise - Vehicle",
+      "target": "Status:In Progress",
+      "value": 7
+    },
+    {
+      "source": "Complaint:Other complaint types",
+      "target": "Status:Assigned",
+      "value": 26
+    },
+    {
+      "source": "Complaint:Other complaint types",
+      "target": "Status:Closed",
+      "value": 8574
+    },
+    {
+      "source": "Complaint:Other complaint types",
+      "target": "Status:In Progress",
+      "value": 497
+    },
+    {
+      "source": "Complaint:Other complaint types",
+      "target": "Status:Open",
+      "value": 172
+    },
+    {
+      "source": "Complaint:Other complaint types",
+      "target": "Status:Started",
+      "value": 4
+    },
+    {
+      "source": "Complaint:PAINT/PLASTER",
+      "target": "Status:Closed",
+      "value": 368
+    },
+    {
+      "source": "Complaint:PAINT/PLASTER",
+      "target": "Status:Open",
+      "value": 38
+    },
+    {
+      "source": "Complaint:PLUMBING",
+      "target": "Status:Closed",
+      "value": 519
+    },
+    {
+      "source": "Complaint:PLUMBING",
+      "target": "Status:Open",
+      "value": 31
+    },
+    {
+      "source": "Complaint:Rodent",
+      "target": "Status:Closed",
+      "value": 409
+    },
+    {
+      "source": "Complaint:Rodent",
+      "target": "Status:In Progress",
+      "value": 11
+    },
+    {
+      "source": "Complaint:Street Condition",
+      "target": "Status:Closed",
+      "value": 645
+    },
+    {
+      "source": "Complaint:Street Condition",
+      "target": "Status:In Progress",
+      "value": 11
+    },
+    {
+      "source": "Complaint:Street Condition",
+      "target": "Status:Open",
+      "value": 16
+    },
+    {
+      "source": "Complaint:Street Condition",
+      "target": "Status:Other status",
+      "value": 42
+    },
+    {
+      "source": "Complaint:Street Light Condition",
+      "target": "Status:Assigned",
+      "value": 19
+    },
+    {
+      "source": "Complaint:Street Light Condition",
+      "target": "Status:Closed",
+      "value": 377
+    },
+    {
+      "source": "Complaint:Street Light Condition",
+      "target": "Status:Open",
+      "value": 18
+    },
+    {
+      "source": "Complaint:Traffic Signal Condition",
+      "target": "Status:Assigned",
+      "value": 1
+    },
+    {
+      "source": "Complaint:Traffic Signal Condition",
+      "target": "Status:Closed",
+      "value": 483
+    },
+    {
+      "source": "Complaint:Traffic Signal Condition",
+      "target": "Status:Open",
+      "value": 12
+    },
+    {
+      "source": "Complaint:UNSANITARY CONDITION",
+      "target": "Status:Closed",
+      "value": 937
+    },
+    {
+      "source": "Complaint:UNSANITARY CONDITION",
+      "target": "Status:Open",
+      "value": 62
+    },
+    {
+      "source": "Complaint:Water System",
+      "target": "Status:Assigned",
+      "value": 1
+    },
+    {
+      "source": "Complaint:Water System",
+      "target": "Status:Closed",
+      "value": 477
+    },
+    {
+      "source": "Complaint:Water System",
+      "target": "Status:Open",
+      "value": 9
+    },
+    {
+      "source": "Complaint:Water System",
+      "target": "Status:Started",
+      "value": 3
+    }
+  ]
+}

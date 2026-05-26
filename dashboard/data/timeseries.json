@@ -1,0 +1,1512 @@
+{
+  "monthly": [
+    {
+      "month": "2024-01",
+      "requests": 1725
+    },
+    {
+      "month": "2024-02",
+      "requests": 1725
+    },
+    {
+      "month": "2024-03",
+      "requests": 1725
+    },
+    {
+      "month": "2024-04",
+      "requests": 1725
+    },
+    {
+      "month": "2024-05",
+      "requests": 1725
+    },
+    {
+      "month": "2024-06",
+      "requests": 1725
+    },
+    {
+      "month": "2024-07",
+      "requests": 1725
+    },
+    {
+      "month": "2024-08",
+      "requests": 1725
+    },
+    {
+      "month": "2024-09",
+      "requests": 1725
+    },
+    {
+      "month": "2024-10",
+      "requests": 1725
+    },
+    {
+      "month": "2024-11",
+      "requests": 1725
+    },
+    {
+      "month": "2024-12",
+      "requests": 1725
+    },
+    {
+      "month": "2025-01",
+      "requests": 1725
+    },
+    {
+      "month": "2025-02",
+      "requests": 1725
+    },
+    {
+      "month": "2025-03",
+      "requests": 1725
+    },
+    {
+      "month": "2025-04",
+      "requests": 1725
+    },
+    {
+      "month": "2025-05",
+      "requests": 1725
+    },
+    {
+      "month": "2025-06",
+      "requests": 1725
+    },
+    {
+      "month": "2025-07",
+      "requests": 1725
+    },
+    {
+      "month": "2025-08",
+      "requests": 1725
+    },
+    {
+      "month": "2025-09",
+      "requests": 1725
+    },
+    {
+      "month": "2025-10",
+      "requests": 1725
+    },
+    {
+      "month": "2025-11",
+      "requests": 1725
+    },
+    {
+      "month": "2025-12",
+      "requests": 1725
+    },
+    {
+      "month": "2026-01",
+      "requests": 1725
+    },
+    {
+      "month": "2026-02",
+      "requests": 1725
+    },
+    {
+      "month": "2026-03",
+      "requests": 1725
+    },
+    {
+      "month": "2026-04",
+      "requests": 1725
+    },
+    {
+      "month": "2026-05",
+      "requests": 1700
+    }
+  ],
+  "monthly_by_category": [
+    {
+      "month": "2024-01",
+      "category": "Animals and Pests",
+      "requests": 28
+    },
+    {
+      "month": "2024-01",
+      "category": "Environment",
+      "requests": 82
+    },
+    {
+      "month": "2024-01",
+      "category": "Housing",
+      "requests": 395
+    },
+    {
+      "month": "2024-01",
+      "category": "Mobility",
+      "requests": 485
+    },
+    {
+      "month": "2024-01",
+      "category": "Noise",
+      "requests": 408
+    },
+    {
+      "month": "2024-01",
+      "category": "Other Civic Services",
+      "requests": 240
+    },
+    {
+      "month": "2024-01",
+      "category": "Public Safety",
+      "requests": 30
+    },
+    {
+      "month": "2024-01",
+      "category": "Sanitation",
+      "requests": 57
+    },
+    {
+      "month": "2024-02",
+      "category": "Animals and Pests",
+      "requests": 38
+    },
+    {
+      "month": "2024-02",
+      "category": "Environment",
+      "requests": 64
+    },
+    {
+      "month": "2024-02",
+      "category": "Housing",
+      "requests": 419
+    },
+    {
+      "month": "2024-02",
+      "category": "Mobility",
+      "requests": 503
+    },
+    {
+      "month": "2024-02",
+      "category": "Noise",
+      "requests": 452
+    },
+    {
+      "month": "2024-02",
+      "category": "Other Civic Services",
+      "requests": 166
+    },
+    {
+      "month": "2024-02",
+      "category": "Public Safety",
+      "requests": 43
+    },
+    {
+      "month": "2024-02",
+      "category": "Sanitation",
+      "requests": 40
+    },
+    {
+      "month": "2024-03",
+      "category": "Animals and Pests",
+      "requests": 27
+    },
+    {
+      "month": "2024-03",
+      "category": "Environment",
+      "requests": 42
+    },
+    {
+      "month": "2024-03",
+      "category": "Housing",
+      "requests": 137
+    },
+    {
+      "month": "2024-03",
+      "category": "Mobility",
+      "requests": 476
+    },
+    {
+      "month": "2024-03",
+      "category": "Noise",
+      "requests": 841
+    },
+    {
+      "month": "2024-03",
+      "category": "Other Civic Services",
+      "requests": 126
+    },
+    {
+      "month": "2024-03",
+      "category": "Public Safety",
+      "requests": 35
+    },
+    {
+      "month": "2024-03",
+      "category": "Sanitation",
+      "requests": 41
+    },
+    {
+      "month": "2024-04",
+      "category": "Animals and Pests",
+      "requests": 47
+    },
+    {
+      "month": "2024-04",
+      "category": "Environment",
+      "requests": 78
+    },
+    {
+      "month": "2024-04",
+      "category": "Housing",
+      "requests": 189
+    },
+    {
+      "month": "2024-04",
+      "category": "Mobility",
+      "requests": 521
+    },
+    {
+      "month": "2024-04",
+      "category": "Noise",
+      "requests": 526
+    },
+    {
+      "month": "2024-04",
+      "category": "Other Civic Services",
+      "requests": 237
+    },
+    {
+      "month": "2024-04",
+      "category": "Public Safety",
+      "requests": 59
+    },
+    {
+      "month": "2024-04",
+      "category": "Sanitation",
+      "requests": 68
+    },
+    {
+      "month": "2024-05",
+      "category": "Animals and Pests",
+      "requests": 30
+    },
+    {
+      "month": "2024-05",
+      "category": "Environment",
+      "requests": 54
+    },
+    {
+      "month": "2024-05",
+      "category": "Housing",
+      "requests": 52
+    },
+    {
+      "month": "2024-05",
+      "category": "Mobility",
+      "requests": 333
+    },
+    {
+      "month": "2024-05",
+      "category": "Noise",
+      "requests": 1025
+    },
+    {
+      "month": "2024-05",
+      "category": "Other Civic Services",
+      "requests": 147
+    },
+    {
+      "month": "2024-05",
+      "category": "Public Safety",
+      "requests": 45
+    },
+    {
+      "month": "2024-05",
+      "category": "Sanitation",
+      "requests": 39
+    },
+    {
+      "month": "2024-06",
+      "category": "Animals and Pests",
+      "requests": 33
+    },
+    {
+      "month": "2024-06",
+      "category": "Environment",
+      "requests": 82
+    },
+    {
+      "month": "2024-06",
+      "category": "Housing",
+      "requests": 72
+    },
+    {
+      "month": "2024-06",
+      "category": "Mobility",
+      "requests": 390
+    },
+    {
+      "month": "2024-06",
+      "category": "Noise",
+      "requests": 838
+    },
+    {
+      "month": "2024-06",
+      "category": "Other Civic Services",
+      "requests": 157
+    },
+    {
+      "month": "2024-06",
+      "category": "Public Safety",
+      "requests": 114
+    },
+    {
+      "month": "2024-06",
+      "category": "Sanitation",
+      "requests": 39
+    },
+    {
+      "month": "2024-07",
+      "category": "Animals and Pests",
+      "requests": 50
+    },
+    {
+      "month": "2024-07",
+      "category": "Environment",
+      "requests": 147
+    },
+    {
+      "month": "2024-07",
+      "category": "Housing",
+      "requests": 201
+    },
+    {
+      "month": "2024-07",
+      "category": "Mobility",
+      "requests": 431
+    },
+    {
+      "month": "2024-07",
+      "category": "Noise",
+      "requests": 527
+    },
+    {
+      "month": "2024-07",
+      "category": "Other Civic Services",
+      "requests": 224
+    },
+    {
+      "month": "2024-07",
+      "category": "Public Safety",
+      "requests": 71
+    },
+    {
+      "month": "2024-07",
+      "category": "Sanitation",
+      "requests": 74
+    },
+    {
+      "month": "2024-08",
+      "category": "Animals and Pests",
+      "requests": 17
+    },
+    {
+      "month": "2024-08",
+      "category": "Environment",
+      "requests": 21
+    },
+    {
+      "month": "2024-08",
+      "category": "Housing",
+      "requests": 40
+    },
+    {
+      "month": "2024-08",
+      "category": "Mobility",
+      "requests": 245
+    },
+    {
+      "month": "2024-08",
+      "category": "Noise",
+      "requests": 1190
+    },
+    {
+      "month": "2024-08",
+      "category": "Other Civic Services",
+      "requests": 124
+    },
+    {
+      "month": "2024-08",
+      "category": "Public Safety",
+      "requests": 44
+    },
+    {
+      "month": "2024-08",
+      "category": "Sanitation",
+      "requests": 44
+    },
+    {
+      "month": "2024-09",
+      "category": "Animals and Pests",
+      "requests": 48
+    },
+    {
+      "month": "2024-09",
+      "category": "Environment",
+      "requests": 63
+    },
+    {
+      "month": "2024-09",
+      "category": "Housing",
+      "requests": 145
+    },
+    {
+      "month": "2024-09",
+      "category": "Mobility",
+      "requests": 453
+    },
+    {
+      "month": "2024-09",
+      "category": "Noise",
+      "requests": 672
+    },
+    {
+      "month": "2024-09",
+      "category": "Other Civic Services",
+      "requests": 191
+    },
+    {
+      "month": "2024-09",
+      "category": "Public Safety",
+      "requests": 68
+    },
+    {
+      "month": "2024-09",
+      "category": "Sanitation",
+      "requests": 85
+    },
+    {
+      "month": "2024-10",
+      "category": "Animals and Pests",
+      "requests": 24
+    },
+    {
+      "month": "2024-10",
+      "category": "Environment",
+      "requests": 45
+    },
+    {
+      "month": "2024-10",
+      "category": "Housing",
+      "requests": 68
+    },
+    {
+      "month": "2024-10",
+      "category": "Mobility",
+      "requests": 333
+    },
+    {
+      "month": "2024-10",
+      "category": "Noise",
+      "requests": 1025
+    },
+    {
+      "month": "2024-10",
+      "category": "Other Civic Services",
+      "requests": 132
+    },
+    {
+      "month": "2024-10",
+      "category": "Public Safety",
+      "requests": 69
+    },
+    {
+      "month": "2024-10",
+      "category": "Sanitation",
+      "requests": 29
+    },
+    {
+      "month": "2024-11",
+      "category": "Animals and Pests",
+      "requests": 10
+    },
+    {
+      "month": "2024-11",
+      "category": "Environment",
+      "requests": 27
+    },
+    {
+      "month": "2024-11",
+      "category": "Housing",
+      "requests": 414
+    },
+    {
+      "month": "2024-11",
+      "category": "Mobility",
+      "requests": 369
+    },
+    {
+      "month": "2024-11",
+      "category": "Noise",
+      "requests": 772
+    },
+    {
+      "month": "2024-11",
+      "category": "Other Civic Services",
+      "requests": 100
+    },
+    {
+      "month": "2024-11",
+      "category": "Public Safety",
+      "requests": 11
+    },
+    {
+      "month": "2024-11",
+      "category": "Sanitation",
+      "requests": 22
+    },
+    {
+      "month": "2024-12",
+      "category": "Animals and Pests",
+      "requests": 13
+    },
+    {
+      "month": "2024-12",
+      "category": "Environment",
+      "requests": 19
+    },
+    {
+      "month": "2024-12",
+      "category": "Housing",
+      "requests": 121
+    },
+    {
+      "month": "2024-12",
+      "category": "Mobility",
+      "requests": 327
+    },
+    {
+      "month": "2024-12",
+      "category": "Noise",
+      "requests": 1117
+    },
+    {
+      "month": "2024-12",
+      "category": "Other Civic Services",
+      "requests": 47
+    },
+    {
+      "month": "2024-12",
+      "category": "Public Safety",
+      "requests": 60
+    },
+    {
+      "month": "2024-12",
+      "category": "Sanitation",
+      "requests": 21
+    },
+    {
+      "month": "2025-01",
+      "category": "Animals and Pests",
+      "requests": 29
+    },
+    {
+      "month": "2025-01",
+      "category": "Environment",
+      "requests": 46
+    },
+    {
+      "month": "2025-01",
+      "category": "Housing",
+      "requests": 318
+    },
+    {
+      "month": "2025-01",
+      "category": "Mobility",
+      "requests": 596
+    },
+    {
+      "month": "2025-01",
+      "category": "Noise",
+      "requests": 555
+    },
+    {
+      "month": "2025-01",
+      "category": "Other Civic Services",
+      "requests": 120
+    },
+    {
+      "month": "2025-01",
+      "category": "Public Safety",
+      "requests": 19
+    },
+    {
+      "month": "2025-01",
+      "category": "Sanitation",
+      "requests": 42
+    },
+    {
+      "month": "2025-02",
+      "category": "Animals and Pests",
+      "requests": 32
+    },
+    {
+      "month": "2025-02",
+      "category": "Environment",
+      "requests": 55
+    },
+    {
+      "month": "2025-02",
+      "category": "Housing",
+      "requests": 256
+    },
+    {
+      "month": "2025-02",
+      "category": "Mobility",
+      "requests": 543
+    },
+    {
+      "month": "2025-02",
+      "category": "Noise",
+      "requests": 620
+    },
+    {
+      "month": "2025-02",
+      "category": "Other Civic Services",
+      "requests": 116
+    },
+    {
+      "month": "2025-02",
+      "category": "Public Safety",
+      "requests": 49
+    },
+    {
+      "month": "2025-02",
+      "category": "Sanitation",
+      "requests": 54
+    },
+    {
+      "month": "2025-03",
+      "category": "Animals and Pests",
+      "requests": 45
+    },
+    {
+      "month": "2025-03",
+      "category": "Environment",
+      "requests": 119
+    },
+    {
+      "month": "2025-03",
+      "category": "Housing",
+      "requests": 210
+    },
+    {
+      "month": "2025-03",
+      "category": "Mobility",
+      "requests": 572
+    },
+    {
+      "month": "2025-03",
+      "category": "Noise",
+      "requests": 475
+    },
+    {
+      "month": "2025-03",
+      "category": "Other Civic Services",
+      "requests": 185
+    },
+    {
+      "month": "2025-03",
+      "category": "Public Safety",
+      "requests": 56
+    },
+    {
+      "month": "2025-03",
+      "category": "Sanitation",
+      "requests": 63
+    },
+    {
+      "month": "2025-04",
+      "category": "Animals and Pests",
+      "requests": 40
+    },
+    {
+      "month": "2025-04",
+      "category": "Environment",
+      "requests": 56
+    },
+    {
+      "month": "2025-04",
+      "category": "Housing",
+      "requests": 140
+    },
+    {
+      "month": "2025-04",
+      "category": "Mobility",
+      "requests": 484
+    },
+    {
+      "month": "2025-04",
+      "category": "Noise",
+      "requests": 740
+    },
+    {
+      "month": "2025-04",
+      "category": "Other Civic Services",
+      "requests": 167
+    },
+    {
+      "month": "2025-04",
+      "category": "Public Safety",
+      "requests": 59
+    },
+    {
+      "month": "2025-04",
+      "category": "Sanitation",
+      "requests": 39
+    },
+    {
+      "month": "2025-05",
+      "category": "Animals and Pests",
+      "requests": 22
+    },
+    {
+      "month": "2025-05",
+      "category": "Environment",
+      "requests": 36
+    },
+    {
+      "month": "2025-05",
+      "category": "Housing",
+      "requests": 64
+    },
+    {
+      "month": "2025-05",
+      "category": "Mobility",
+      "requests": 385
+    },
+    {
+      "month": "2025-05",
+      "category": "Noise",
+      "requests": 1064
+    },
+    {
+      "month": "2025-05",
+      "category": "Other Civic Services",
+      "requests": 94
+    },
+    {
+      "month": "2025-05",
+      "category": "Public Safety",
+      "requests": 31
+    },
+    {
+      "month": "2025-05",
+      "category": "Sanitation",
+      "requests": 29
+    },
+    {
+      "month": "2025-06",
+      "category": "Animals and Pests",
+      "requests": 70
+    },
+    {
+      "month": "2025-06",
+      "category": "Environment",
+      "requests": 156
+    },
+    {
+      "month": "2025-06",
+      "category": "Housing",
+      "requests": 111
+    },
+    {
+      "month": "2025-06",
+      "category": "Mobility",
+      "requests": 433
+    },
+    {
+      "month": "2025-06",
+      "category": "Noise",
+      "requests": 556
+    },
+    {
+      "month": "2025-06",
+      "category": "Other Civic Services",
+      "requests": 185
+    },
+    {
+      "month": "2025-06",
+      "category": "Public Safety",
+      "requests": 138
+    },
+    {
+      "month": "2025-06",
+      "category": "Sanitation",
+      "requests": 76
+    },
+    {
+      "month": "2025-07",
+      "category": "Animals and Pests",
+      "requests": 39
+    },
+    {
+      "month": "2025-07",
+      "category": "Environment",
+      "requests": 264
+    },
+    {
+      "month": "2025-07",
+      "category": "Housing",
+      "requests": 161
+    },
+    {
+      "month": "2025-07",
+      "category": "Mobility",
+      "requests": 504
+    },
+    {
+      "month": "2025-07",
+      "category": "Noise",
+      "requests": 399
+    },
+    {
+      "month": "2025-07",
+      "category": "Other Civic Services",
+      "requests": 232
+    },
+    {
+      "month": "2025-07",
+      "category": "Public Safety",
+      "requests": 51
+    },
+    {
+      "month": "2025-07",
+      "category": "Sanitation",
+      "requests": 75
+    },
+    {
+      "month": "2025-08",
+      "category": "Animals and Pests",
+      "requests": 21
+    },
+    {
+      "month": "2025-08",
+      "category": "Environment",
+      "requests": 30
+    },
+    {
+      "month": "2025-08",
+      "category": "Housing",
+      "requests": 38
+    },
+    {
+      "month": "2025-08",
+      "category": "Mobility",
+      "requests": 223
+    },
+    {
+      "month": "2025-08",
+      "category": "Noise",
+      "requests": 1247
+    },
+    {
+      "month": "2025-08",
+      "category": "Other Civic Services",
+      "requests": 85
+    },
+    {
+      "month": "2025-08",
+      "category": "Public Safety",
+      "requests": 42
+    },
+    {
+      "month": "2025-08",
+      "category": "Sanitation",
+      "requests": 39
+    },
+    {
+      "month": "2025-09",
+      "category": "Animals and Pests",
+      "requests": 28
+    },
+    {
+      "month": "2025-09",
+      "category": "Environment",
+      "requests": 61
+    },
+    {
+      "month": "2025-09",
+      "category": "Housing",
+      "requests": 123
+    },
+    {
+      "month": "2025-09",
+      "category": "Mobility",
+      "requests": 540
+    },
+    {
+      "month": "2025-09",
+      "category": "Noise",
+      "requests": 658
+    },
+    {
+      "month": "2025-09",
+      "category": "Other Civic Services",
+      "requests": 190
+    },
+    {
+      "month": "2025-09",
+      "category": "Public Safety",
+      "requests": 56
+    },
+    {
+      "month": "2025-09",
+      "category": "Sanitation",
+      "requests": 69
+    },
+    {
+      "month": "2025-10",
+      "category": "Animals and Pests",
+      "requests": 12
+    },
+    {
+      "month": "2025-10",
+      "category": "Environment",
+      "requests": 57
+    },
+    {
+      "month": "2025-10",
+      "category": "Housing",
+      "requests": 326
+    },
+    {
+      "month": "2025-10",
+      "category": "Mobility",
+      "requests": 380
+    },
+    {
+      "month": "2025-10",
+      "category": "Noise",
+      "requests": 839
+    },
+    {
+      "month": "2025-10",
+      "category": "Other Civic Services",
+      "requests": 69
+    },
+    {
+      "month": "2025-10",
+      "category": "Public Safety",
+      "requests": 24
+    },
+    {
+      "month": "2025-10",
+      "category": "Sanitation",
+      "requests": 18
+    },
+    {
+      "month": "2025-11",
+      "category": "Animals and Pests",
+      "requests": 17
+    },
+    {
+      "month": "2025-11",
+      "category": "Environment",
+      "requests": 42
+    },
+    {
+      "month": "2025-11",
+      "category": "Housing",
+      "requests": 355
+    },
+    {
+      "month": "2025-11",
+      "category": "Mobility",
+      "requests": 381
+    },
+    {
+      "month": "2025-11",
+      "category": "Noise",
+      "requests": 754
+    },
+    {
+      "month": "2025-11",
+      "category": "Other Civic Services",
+      "requests": 125
+    },
+    {
+      "month": "2025-11",
+      "category": "Public Safety",
+      "requests": 13
+    },
+    {
+      "month": "2025-11",
+      "category": "Sanitation",
+      "requests": 38
+    },
+    {
+      "month": "2025-12",
+      "category": "Animals and Pests",
+      "requests": 14
+    },
+    {
+      "month": "2025-12",
+      "category": "Environment",
+      "requests": 38
+    },
+    {
+      "month": "2025-12",
+      "category": "Housing",
+      "requests": 423
+    },
+    {
+      "month": "2025-12",
+      "category": "Mobility",
+      "requests": 539
+    },
+    {
+      "month": "2025-12",
+      "category": "Noise",
+      "requests": 545
+    },
+    {
+      "month": "2025-12",
+      "category": "Other Civic Services",
+      "requests": 81
+    },
+    {
+      "month": "2025-12",
+      "category": "Public Safety",
+      "requests": 59
+    },
+    {
+      "month": "2025-12",
+      "category": "Sanitation",
+      "requests": 26
+    },
+    {
+      "month": "2026-01",
+      "category": "Animals and Pests",
+      "requests": 15
+    },
+    {
+      "month": "2026-01",
+      "category": "Environment",
+      "requests": 40
+    },
+    {
+      "month": "2026-01",
+      "category": "Housing",
+      "requests": 550
+    },
+    {
+      "month": "2026-01",
+      "category": "Mobility",
+      "requests": 480
+    },
+    {
+      "month": "2026-01",
+      "category": "Noise",
+      "requests": 456
+    },
+    {
+      "month": "2026-01",
+      "category": "Other Civic Services",
+      "requests": 157
+    },
+    {
+      "month": "2026-01",
+      "category": "Public Safety",
+      "requests": 15
+    },
+    {
+      "month": "2026-01",
+      "category": "Sanitation",
+      "requests": 12
+    },
+    {
+      "month": "2026-02",
+      "category": "Animals and Pests",
+      "requests": 19
+    },
+    {
+      "month": "2026-02",
+      "category": "Environment",
+      "requests": 54
+    },
+    {
+      "month": "2026-02",
+      "category": "Housing",
+      "requests": 222
+    },
+    {
+      "month": "2026-02",
+      "category": "Mobility",
+      "requests": 537
+    },
+    {
+      "month": "2026-02",
+      "category": "Noise",
+      "requests": 737
+    },
+    {
+      "month": "2026-02",
+      "category": "Other Civic Services",
+      "requests": 106
+    },
+    {
+      "month": "2026-02",
+      "category": "Public Safety",
+      "requests": 16
+    },
+    {
+      "month": "2026-02",
+      "category": "Sanitation",
+      "requests": 34
+    },
+    {
+      "month": "2026-03",
+      "category": "Animals and Pests",
+      "requests": 21
+    },
+    {
+      "month": "2026-03",
+      "category": "Environment",
+      "requests": 59
+    },
+    {
+      "month": "2026-03",
+      "category": "Housing",
+      "requests": 177
+    },
+    {
+      "month": "2026-03",
+      "category": "Mobility",
+      "requests": 482
+    },
+    {
+      "month": "2026-03",
+      "category": "Noise",
+      "requests": 749
+    },
+    {
+      "month": "2026-03",
+      "category": "Other Civic Services",
+      "requests": 132
+    },
+    {
+      "month": "2026-03",
+      "category": "Public Safety",
+      "requests": 51
+    },
+    {
+      "month": "2026-03",
+      "category": "Sanitation",
+      "requests": 54
+    },
+    {
+      "month": "2026-04",
+      "category": "Animals and Pests",
+      "requests": 36
+    },
+    {
+      "month": "2026-04",
+      "category": "Environment",
+      "requests": 72
+    },
+    {
+      "month": "2026-04",
+      "category": "Housing",
+      "requests": 220
+    },
+    {
+      "month": "2026-04",
+      "category": "Mobility",
+      "requests": 523
+    },
+    {
+      "month": "2026-04",
+      "category": "Noise",
+      "requests": 600
+    },
+    {
+      "month": "2026-04",
+      "category": "Other Civic Services",
+      "requests": 173
+    },
+    {
+      "month": "2026-04",
+      "category": "Public Safety",
+      "requests": 44
+    },
+    {
+      "month": "2026-04",
+      "category": "Sanitation",
+      "requests": 57
+    },
+    {
+      "month": "2026-05",
+      "category": "Animals and Pests",
+      "requests": 15
+    },
+    {
+      "month": "2026-05",
+      "category": "Environment",
+      "requests": 86
+    },
+    {
+      "month": "2026-05",
+      "category": "Housing",
+      "requests": 136
+    },
+    {
+      "month": "2026-05",
+      "category": "Mobility",
+      "requests": 412
+    },
+    {
+      "month": "2026-05",
+      "category": "Noise",
+      "requests": 870
+    },
+    {
+      "month": "2026-05",
+      "category": "Other Civic Services",
+      "requests": 98
+    },
+    {
+      "month": "2026-05",
+      "category": "Public Safety",
+      "requests": 54
+    },
+    {
+      "month": "2026-05",
+      "category": "Sanitation",
+      "requests": 29
+    }
+  ],
+  "weekday_hour": [
+    {
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "hour": 18,
+      "requests": 69
+    },
+    {
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "hour": 19,
+      "requests": 340
+    },
+    {
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "hour": 20,
+      "requests": 1097
+    },
+    {
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "hour": 21,
+      "requests": 1314
+    },
+    {
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "hour": 22,
+      "requests": 1287
+    },
+    {
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "hour": 23,
+      "requests": 1068
+    },
+    {
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "hour": 18,
+      "requests": 93
+    },
+    {
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "hour": 19,
+      "requests": 325
+    },
+    {
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "hour": 20,
+      "requests": 869
+    },
+    {
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "hour": 21,
+      "requests": 1843
+    },
+    {
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "hour": 22,
+      "requests": 2028
+    },
+    {
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "hour": 23,
+      "requests": 1742
+    },
+    {
+      "weekday": 2,
+      "weekday_name": "Wednesday",
+      "hour": 19,
+      "requests": 564
+    },
+    {
+      "weekday": 2,
+      "weekday_name": "Wednesday",
+      "hour": 20,
+      "requests": 1492
+    },
+    {
+      "weekday": 2,
+      "weekday_name": "Wednesday",
+      "hour": 21,
+      "requests": 1728
+    },
+    {
+      "weekday": 2,
+      "weekday_name": "Wednesday",
+      "hour": 22,
+      "requests": 1708
+    },
+    {
+      "weekday": 2,
+      "weekday_name": "Wednesday",
+      "hour": 23,
+      "requests": 1408
+    },
+    {
+      "weekday": 3,
+      "weekday_name": "Thursday",
+      "hour": 19,
+      "requests": 763
+    },
+    {
+      "weekday": 3,
+      "weekday_name": "Thursday",
+      "hour": 20,
+      "requests": 1217
+    },
+    {
+      "weekday": 3,
+      "weekday_name": "Thursday",
+      "hour": 21,
+      "requests": 1645
+    },
+    {
+      "weekday": 3,
+      "weekday_name": "Thursday",
+      "hour": 22,
+      "requests": 1869
+    },
+    {
+      "weekday": 3,
+      "weekday_name": "Thursday",
+      "hour": 23,
+      "requests": 1406
+    },
+    {
+      "weekday": 4,
+      "weekday_name": "Friday",
+      "hour": 19,
+      "requests": 488
+    },
+    {
+      "weekday": 4,
+      "weekday_name": "Friday",
+      "hour": 20,
+      "requests": 643
+    },
+    {
+      "weekday": 4,
+      "weekday_name": "Friday",
+      "hour": 21,
+      "requests": 1691
+    },
+    {
+      "weekday": 4,
+      "weekday_name": "Friday",
+      "hour": 22,
+      "requests": 2193
+    },
+    {
+      "weekday": 4,
+      "weekday_name": "Friday",
+      "hour": 23,
+      "requests": 1885
+    },
+    {
+      "weekday": 5,
+      "weekday_name": "Saturday",
+      "hour": 20,
+      "requests": 425
+    },
+    {
+      "weekday": 5,
+      "weekday_name": "Saturday",
+      "hour": 21,
+      "requests": 2657
+    },
+    {
+      "weekday": 5,
+      "weekday_name": "Saturday",
+      "hour": 22,
+      "requests": 3515
+    },
+    {
+      "weekday": 5,
+      "weekday_name": "Saturday",
+      "hour": 23,
+      "requests": 3223
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 0,
+      "requests": 303
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 1,
+      "requests": 201
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 2,
+      "requests": 1
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 20,
+      "requests": 963
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 21,
+      "requests": 1668
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 22,
+      "requests": 2326
+    },
+    {
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "hour": 23,
+      "requests": 1943
+    }
+  ]
+}
