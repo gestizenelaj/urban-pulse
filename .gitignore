@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.geojson
+data/processed/clean_311_sample.csv
+logs/
