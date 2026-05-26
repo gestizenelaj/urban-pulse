@@ -1,0 +1,26 @@
+complaint_type,requests,median_response_hours
+Noise - Residential,11331,1.0
+Illegal Parking,7997,1.7
+Noise - Street/Sidewalk,4979,0.7
+HEAT/HOT WATER,3655,41.4
+Blocked Driveway,2880,1.8
+Noise - Commercial,2405,0.6
+Noise - Vehicle,1057,0.7
+UNSANITARY CONDITION,999,214.5
+Noise,947,42.1
+Street Condition,714,20.7
+PLUMBING,550,164.9
+Abandoned Vehicle,546,1.7
+Traffic Signal Condition,496,2.2
+Water System,490,9.3
+Dirty Condition,441,16.1
+Rodent,420,4.3
+Street Light Condition,414,156.6
+PAINT/PLASTER,406,180.8
+Illegal Fireworks,382,0.9
+WATER LEAK,376,254.8
+Encampment,368,1.2
+Non-Emergency Police Matter,342,0.7
+DOOR/WINDOW,329,238.4
+Derelict Vehicles,318,16.7
+Illegal Dumping,292,59.6
